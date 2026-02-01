@@ -31,7 +31,14 @@
 			"style": {
 				"navigationBarTitleText": "文章详情"
 			}
-		}
+		},
+        {
+            "path": "pages/person/edit",
+            "style": {
+                "navigationBarTitleText": "编辑成员",
+                "enablePullDownRefresh": false
+            }
+       }
 	],
 	"globalStyle": {
 		"navigationBarTextStyle": "black",
